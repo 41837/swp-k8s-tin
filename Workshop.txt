@@ -1,0 +1,20 @@
+1. ให้เขียน Code ด้วยภาษา Rust โดยแยกโครงสร้างออกเป็นดังนี้
+    a. Source Code
+    b. Package Manager
+    c. Dependency File
+    d. App Runtime & App Package or OS Executable file
+
+2. ให้ปรับ Project ปัจจุบันเป็น Web Application (Event Driven)
+    a. โครงสร้างในรูปแบบ json
+    b. มี log
+
+
+ภาษาที่ต้องทำ
+1. Java
+2. Go
+3. Bash
+4. Dart
+5. Javascript
+6. Python
+7. PHP
+8. C#
