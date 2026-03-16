@@ -1,0 +1,15 @@
+{
+    "name": "tin.t/php-event-driven-webapp",
+    "autoload": {
+        "psr-4": {
+            "TinT\\PhpEventDrivenWebapp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Tin",
+            "email": "tin.temduang@gmail.com"
+        }
+    ],
+    "require": {}
+}
