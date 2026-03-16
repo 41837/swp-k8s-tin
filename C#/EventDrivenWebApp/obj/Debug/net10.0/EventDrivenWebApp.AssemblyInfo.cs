@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EventDrivenWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+831670cdb927522a0884d80fa3490e7d6e4183bc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0c5c0a737d4d9fc5106b46fe7702cd0075aac8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("EventDrivenWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EventDrivenWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
