@@ -16,10 +16,10 @@ src
 # b. Package Manager
 
 โปรเจคนี้ใช้ Apache Maven เป็น Package Manager
-ตัวอย่างคำสั่ง:
 
-mvn spring-boot:run
-mvn clean package
+Example commands:
+    mvn spring-boot:run
+    mvn clean package
 
 ------------------------------------------------------------------------
 

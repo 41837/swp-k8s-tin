@@ -11,7 +11,6 @@ The main source code of the application is located in:
 This project uses **Cargo** as the package manager.
 
 Example commands:
-
     cargo build
     cargo run
     cargo build --release
